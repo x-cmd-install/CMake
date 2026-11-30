@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.5.1` (2026-11-19)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 8,175 · **Forks**: 2,709 · **Open issues**: 0 · **Contributors**: 1,531
+- **Stars**: 8,176 · **Forks**: 2,709 · **Open issues**: 0 · **Contributors**: 1,530
 
 ## Totals (cumulative)
 
-- **Releases**: 340 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 78757
+- **Releases**: 340 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 78758
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 474 |
-| last60d | 2026-09-30 | 8 | 0 | 0 | 0 | 0 | 1113 |
-| 90d | 2026-08-31 | 10 | 0 | 0 | 0 | 0 | 1420 |
-| last180d | 2026-06-02 | 19 | 0 | 0 | 0 | 0 | 2579 |
-| 360d | 2025-12-04 | 39 | 0 | 0 | 0 | 0 | 5063 |
-| last720d | 2024-12-09 | 74 | 0 | 0 | 0 | 0 | 10521 |
+| 30d | 2026-10-31 | 3 | 0 | 0 | 0 | 0 | 475 |
+| last60d | 2026-10-01 | 8 | 0 | 0 | 0 | 0 | 1114 |
+| 90d | 2026-09-01 | 10 | 0 | 0 | 0 | 0 | 1421 |
+| last180d | 2026-06-03 | 19 | 0 | 0 | 0 | 0 | 2580 |
+| 360d | 2025-12-05 | 39 | 0 | 0 | 0 | 0 | 5064 |
+| last720d | 2024-12-10 | 74 | 0 | 0 | 0 | 0 | 10507 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for CMake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:14:21Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:49:44Z._
