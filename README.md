@@ -14,15 +14,15 @@ x install CMake
 
 ## Code insight
 
-Total: **1,313,924** lines of code across **21391** files in the top 5 languages.
+Total: **1,314,278** lines of code across **21396** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 375,711 | 72,549 | 58,012 | 1824 |
-| Cpp | 320,308 | 26,152 | 40,169 | 2118 |
-| CMake | 291,735 | 27,944 | 53,578 | 12865 |
-| CHeader | 118,909 | 56,608 | 26,270 | 1741 |
-| ReStructuredText | 89,881 | 0 | 32,421 | 2843 |
+| Cpp | 320,446 | 26,159 | 40,187 | 2120 |
+| CMake | 291,790 | 27,946 | 53,578 | 12866 |
+| CHeader | 119,037 | 56,619 | 26,300 | 1742 |
+| ReStructuredText | 89,913 | 0 | 32,428 | 2844 |
 
 ## OpenSSF Scorecard
 
@@ -42,56 +42,56 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.4.6` (2026-12-16)
-- **Last commit**: 2026-12-17
+- **Latest**: `v4.5.2` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 8,189 · **Forks**: 2,715 · **Open issues**: 0 · **Contributors**: 1,534
+- **Stars**: 8,189 · **Forks**: 2,714 · **Open issues**: 0 · **Contributors**: 1,535
 
 ## Totals (cumulative)
 
-- **Releases**: 343 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 79238
+- **Releases**: 344 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 79281
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 0 | 0 | 0 | 0 | 635 |
-| last60d | 2026-10-19 | 9 | 0 | 0 | 0 | 0 | 1351 |
-| 90d | 2026-09-19 | 11 | 0 | 0 | 0 | 0 | 1783 |
-| last180d | 2026-06-21 | 18 | 0 | 0 | 0 | 0 | 2845 |
-| 360d | 2025-12-23 | 40 | 0 | 0 | 0 | 0 | 5364 |
-| last720d | 2024-12-28 | 76 | 0 | 0 | 0 | 0 | 10823 |
+| 30d | 2026-11-19 | 5 | 0 | 0 | 0 | 0 | 678 |
+| last60d | 2026-10-20 | 10 | 0 | 0 | 0 | 0 | 1394 |
+| 90d | 2026-09-20 | 12 | 0 | 0 | 0 | 0 | 1826 |
+| last180d | 2026-06-22 | 19 | 0 | 0 | 0 | 0 | 2888 |
+| 360d | 2025-12-24 | 41 | 0 | 0 | 0 | 0 | 5407 |
+| last720d | 2024-12-29 | 77 | 0 | 0 | 0 | 0 | 10862 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cmake-4.5.1-files-v1.json](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-files-v1.json) | 4.2 KiB | `other` |
-| [cmake-4.5.1-linux-aarch64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.sh) | 51.2 MiB | `native/linux/arm64` |
-| [cmake-4.5.1-linux-aarch64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz) | 51.2 MiB | `native/linux/arm64` |
-| [cmake-4.5.1-linux-x86_64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.sh) | 63.9 MiB | `native/linux/x64` |
-| [cmake-4.5.1-linux-x86_64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-x86_64.tar.gz) | 63.9 MiB | `native/linux/x64` |
-| [cmake-4.5.1-macos-universal.dmg](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.dmg) | 89.8 MiB | `native/darwin/x64` |
-| [cmake-4.5.1-macos-universal.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos-universal.tar.gz) | 88.5 MiB | `native/darwin/x64` |
-| [cmake-4.5.1-macos10.10-universal.dmg](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos10.10-universal.dmg) | 87.0 MiB | `native/darwin/x64` |
-| [cmake-4.5.1-macos10.10-universal.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-macos10.10-universal.tar.gz) | 85.7 MiB | `native/darwin/x64` |
-| [cmake-4.5.1-SHA-256.txt](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-SHA-256.txt) | 2.0 KiB | `other` |
-| [cmake-4.5.1-SHA-256.txt.asc](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-SHA-256.txt.asc) | 833 B | `other` |
-| [cmake-4.5.1-sunos-sparc64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-sunos-sparc64.sh) | 46.6 MiB | `other` |
-| [cmake-4.5.1-sunos-sparc64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-sunos-sparc64.tar.gz) | 46.6 MiB | `native/unknown` |
-| [cmake-4.5.1-sunos-x86_64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-sunos-x86_64.sh) | 48.7 MiB | `other` |
-| [cmake-4.5.1-sunos-x86_64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-sunos-x86_64.tar.gz) | 48.7 MiB | `native/linux/x64` |
-| [cmake-4.5.1-windows-arm64.msi](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-arm64.msi) | 36.5 MiB | `native/win/arm64` |
-| [cmake-4.5.1-windows-arm64.zip](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-arm64.zip) | 51.8 MiB | `native/win/arm64` |
-| [cmake-4.5.1-windows-i386.msi](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-i386.msi) | 36.3 MiB | `native/win/x64` |
-| [cmake-4.5.1-windows-i386.zip](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-i386.zip) | 50.6 MiB | `native/win/x64` |
-| [cmake-4.5.1-windows-x86_64.msi](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-x86_64.msi) | 38.7 MiB | `native/win/x64` |
-| [cmake-4.5.1-windows-x86_64.zip](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-x86_64.zip) | 54.0 MiB | `native/win/x64` |
-| [cmake-4.5.1.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz) | 13.3 MiB | `native/unknown` |
-| [cmake-4.5.1.zip](https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.zip) | 24.5 MiB | `other` |
+| [cmake-4.5.2-files-v1.json](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-files-v1.json) | 4.2 KiB | `other` |
+| [cmake-4.5.2-linux-aarch64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.sh) | 51.2 MiB | `native/linux/arm64` |
+| [cmake-4.5.2-linux-aarch64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz) | 51.2 MiB | `native/linux/arm64` |
+| [cmake-4.5.2-linux-x86_64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.sh) | 63.9 MiB | `native/linux/x64` |
+| [cmake-4.5.2-linux-x86_64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz) | 63.9 MiB | `native/linux/x64` |
+| [cmake-4.5.2-macos-universal.dmg](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.dmg) | 89.8 MiB | `native/darwin/x64` |
+| [cmake-4.5.2-macos-universal.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz) | 88.5 MiB | `native/darwin/x64` |
+| [cmake-4.5.2-macos10.10-universal.dmg](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos10.10-universal.dmg) | 87.0 MiB | `native/darwin/x64` |
+| [cmake-4.5.2-macos10.10-universal.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos10.10-universal.tar.gz) | 85.7 MiB | `native/darwin/x64` |
+| [cmake-4.5.2-SHA-256.txt](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-SHA-256.txt) | 2.0 KiB | `other` |
+| [cmake-4.5.2-SHA-256.txt.asc](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-SHA-256.txt.asc) | 833 B | `other` |
+| [cmake-4.5.2-sunos-sparc64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-sunos-sparc64.sh) | 46.6 MiB | `other` |
+| [cmake-4.5.2-sunos-sparc64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-sunos-sparc64.tar.gz) | 46.6 MiB | `native/unknown` |
+| [cmake-4.5.2-sunos-x86_64.sh](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-sunos-x86_64.sh) | 48.7 MiB | `other` |
+| [cmake-4.5.2-sunos-x86_64.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-sunos-x86_64.tar.gz) | 48.7 MiB | `native/linux/x64` |
+| [cmake-4.5.2-windows-arm64.msi](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-arm64.msi) | 36.5 MiB | `native/win/arm64` |
+| [cmake-4.5.2-windows-arm64.zip](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-arm64.zip) | 51.8 MiB | `native/win/arm64` |
+| [cmake-4.5.2-windows-i386.msi](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.msi) | 36.3 MiB | `native/win/x64` |
+| [cmake-4.5.2-windows-i386.zip](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.zip) | 50.6 MiB | `native/win/x64` |
+| [cmake-4.5.2-windows-x86_64.msi](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.msi) | 38.7 MiB | `native/win/x64` |
+| [cmake-4.5.2-windows-x86_64.zip](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.zip) | 54.0 MiB | `native/win/x64` |
+| [cmake-4.5.2.tar.gz](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2.tar.gz) | 13.3 MiB | `native/unknown` |
+| [cmake-4.5.2.zip](https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2.zip) | 24.5 MiB | `other` |
 
 ## Improve this data
 
@@ -102,4 +102,4 @@ Install metadata for CMake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:08:34Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:59:24Z._
