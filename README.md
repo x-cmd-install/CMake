@@ -14,15 +14,15 @@ x install CMake
 
 ## Code insight
 
-Total: **1,314,278** lines of code across **21396** files in the top 5 languages.
+Total: **1,313,970** lines of code across **21396** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 375,711 | 72,549 | 58,012 | 1824 |
-| Cpp | 320,446 | 26,159 | 40,187 | 2120 |
-| CMake | 291,790 | 27,946 | 53,578 | 12866 |
-| CHeader | 119,037 | 56,619 | 26,300 | 1742 |
-| ReStructuredText | 89,913 | 0 | 32,428 | 2844 |
+| Cpp | 320,150 | 26,171 | 40,230 | 2120 |
+| CMake | 291,791 | 27,946 | 53,578 | 12866 |
+| CHeader | 119,020 | 56,619 | 26,300 | 1742 |
+| ReStructuredText | 89,915 | 0 | 32,429 | 2844 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.5.2` (2026-12-18)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 8,190 · **Forks**: 2,714 · **Open issues**: 0 · **Contributors**: 1,535
+- **Stars**: 8,192 · **Forks**: 2,714 · **Open issues**: 0 · **Contributors**: 1,533
 
 ## Totals (cumulative)
 
-- **Releases**: 344 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 79284
+- **Releases**: 344 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 79296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 0 | 0 | 0 | 0 | 519 |
-| last60d | 2026-10-22 | 10 | 0 | 0 | 0 | 0 | 1200 |
-| 90d | 2026-09-22 | 12 | 0 | 0 | 0 | 0 | 1726 |
-| last180d | 2026-06-24 | 19 | 0 | 0 | 0 | 0 | 2811 |
-| 360d | 2025-12-26 | 41 | 0 | 0 | 0 | 0 | 5391 |
-| last720d | 2024-12-31 | 77 | 0 | 0 | 0 | 0 | 10860 |
+| 30d | 2026-11-22 | 4 | 0 | 0 | 0 | 0 | 531 |
+| last60d | 2026-10-23 | 10 | 0 | 0 | 0 | 0 | 1212 |
+| 90d | 2026-09-23 | 12 | 0 | 0 | 0 | 0 | 1738 |
+| last180d | 2026-06-25 | 19 | 0 | 0 | 0 | 0 | 2823 |
+| 360d | 2025-12-27 | 41 | 0 | 0 | 0 | 0 | 5403 |
+| last720d | 2025-01-01 | 77 | 0 | 0 | 0 | 0 | 10870 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for CMake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:23:23Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:41:26Z._
